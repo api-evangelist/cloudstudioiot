@@ -72,7 +72,7 @@ Cloud Studio IoT provides an Industrial AI IoT platform delivering end‑to‑en
 
 Everything profiled for Cloud Studio IoT is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudstudioiot/](https://apis.io/providers/cloudstudioiot/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Cloud Studio IoT Access tokens API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-access-tokens-api/) — Create and delete the persistent access tokens the rest of the API uses.
 - [Cloud Studio IoT Alarms API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-alarms-api/) — Alarms recorded by the platform, open and closed.
@@ -80,16 +80,29 @@ Everything profiled for Cloud Studio IoT is published on APIs.io rather than in 
 - [Cloud Studio IoT Endpoint data API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-endpoint-data-api/) — Readings reported by endpoints (sensors and actuators).
 - [Cloud Studio IoT Geozones API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-geozones-api/) — Geozones of a client and the vehicles inside them.
 - [Cloud Studio IoT Instance API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-instance-api/) — Map of clients, facilities, devices and endpoints.
+- [Cloud Studio IoT Webhooks API](https://apis.io/apis/cloudstudioiot/cloudstudioiot-webhooks-api/) — Events the platform sends to your own URL: a step of an action ("Call a webhook") and the alarms of an alert when they open, close or are acknowledged.…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Cloudstudioiot Webhooks](https://apis.io/asyncapis/cloudstudioiot/cloudstudioiot-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [cloudstudioiot-mcp.yml](https://apis.io/servers/cloudstudioiot/cloudstudioiot-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cloudstudioiot Agentic Access](https://apis.io/agentic-access/cloudstudioiot/cloudstudioiot-agentic-access/)
+- [Cloud Studio IoT Agentic Access](https://apis.io/agentic-access/cloudstudioiot/cloudstudioiot-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -114,18 +127,26 @@ Spectral rulesets for the provider's contracts.
 
 - [Cloud Studio IoT API Rules](https://apis.io/rules/cloudstudioiot/cloudstudioiot-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cloudstudioiot Authentication](https://apis.io/security/cloudstudioiot/cloudstudioiot-authentication/)
-- [Cloudstudioiot Domain Security](https://apis.io/security/cloudstudioiot/cloudstudioiot-domain-security/)
+- [Cloud Studio IoT Authentication](https://apis.io/security/cloudstudioiot/cloudstudioiot-authentication/)
+- [Cloud Studio IoT Domain Security](https://apis.io/security/cloudstudioiot/cloudstudioiot-domain-security/)
+- [Cloud Studio IoT Vulnerability Disclosure](https://apis.io/security/cloudstudioiot/cloudstudioiot-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Cloudstudioiot Plans Pricing](https://apis.io/plans/cloudstudioiot/cloudstudioiot-plans-pricing/)
+- [Cloud Studio IoT Plans Pricing](https://apis.io/plans/cloudstudioiot/cloudstudioiot-plans-pricing/)
+- [Cloud Studio IoT Price Estimates](https://apis.io/plans/cloudstudioiot/cloudstudioiot-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cloud Studio IoT Finops](https://apis.io/finops/cloudstudioiot/cloudstudioiot-finops/)
 
 ## Where to find this API
 
